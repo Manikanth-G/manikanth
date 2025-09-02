@@ -1,0 +1,40 @@
+ 
+center{
+    text-align:center;
+    
+}
+button {
+  background-color: #0b20dd;  
+  color: rgb(131, 29, 29);
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #23a0a6;
+}
+.landing{
+  align-items: center;
+  position: relative;
+  height:85%;
+  width:90%;
+}
+.logo{
+  height:15%;
+  width:15%;
+  display:flex;
+  position: static;
+}
+
+.head{
+  display:flex;
+  justify-content: space-evenly;
+  
+}
+.log{
+font-style:oblique;
+}
